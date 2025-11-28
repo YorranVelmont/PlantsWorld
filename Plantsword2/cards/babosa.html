@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jardins</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <style>/* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #03460c85;
+      color: #072b03;
+      line-height: 1.6;
+    }
+    
+    /* Container padrão */
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+      
+    
+    /* Cabeçalho */
+    header {
+      background-color: #0000003d;
+      color: rgb(255, 255, 255);
+      padding: 20px 0;
+    }
+    
+    header h1 {
+      margin: 0;
+    }
+    
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    
+    nav a:hover {
+      text-decoration: underline;
+    }
+    
+    /* Hero */
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?luxury,garden') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      background-attachment: fixed;
+    }
+    
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    
+    .hero p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+    
+    /* Dicas */
+    .dicas {
+      padding: 60px 0;
+      background-color: #7d806c18;
+    }
+    
+    .dicas h3 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2em;
+      color: #ffffff6e;
+    }
+    
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      
+    }
+    
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      max-width: 1000px;
+      transition: transform 0.3s ease;
+      
+    }
+    
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .card img {
+      width: 100%;
+      display: block;
+    }
+    
+    .card h4 {
+      margin: 15px;
+      color: #153d05de;
+    }
+    
+    .card p {
+      margin: 0 15px 20px;
+    }
+    
+    /* Galeria */
+    .galeria {
+      padding: 60px 0;
+    }
+    
+    .galeria h3 {
+      text-align: center;
+      color: #2e7d324b;
+      margin-bottom: 40px;
+    }
+    
+    .fotos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    
+    .fotos img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 8px;
+    }
+    
+    /* Rodapé */
+    footer {
+      background-color: #3f5540;
+      color: white;
+      text-align: center;
+      padding: 30px 0;
+      margin-top: 40px;
+    }
+    
+    footer .social {
+      margin-top: 10px;
+    }
+    
+    footer .social a {
+      color: #92ba98;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    
+    footer .social a:hover {
+      text-decoration: underline;
+    }
+    </style>
+  <header>
+    <div class="container">
+      <h1>PlantsWorld</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Início</a></li>
+          <li><a href="#">Dicas</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Transforme seu jardim em uma obra de arte</h2>
+      <p>Dicas exclusivas para quem busca elegância e natureza no mesmo espaço.</p>
+    </div>
+  </section>
+
+  <section class="dicas">
+    <div class="container">
+      <h3>Dicas Recentes</h3>
+      <div class="cards">
+        <div class="card">
+          <img src="img.gi.webp" alt="Girassol">
+          <h4>Como cuidar de Girassol</h4>
+<section>
+          <p>Cuidar de uma babosa é fácil, pois ela é uma planta suculenta resistente, que exige pouca manutenção e ainda oferece vários benefícios medicinais e estéticos.</p> 
+                    <p>🌞 1. Escolha do local</p> 
+          <p>Sol pleno ou meia sombra: A babosa gosta de bastante luz. Pode ficar no sol direto por várias horas, mas também se adapta a locais com luz indireta intensa.</p>
+                <p>Ambiente ventilado: Evite deixá-la em locais abafados e úmidos, pois ela prefere ar seco e boa circulação.</p>
+           <p>🌱 2. Solo ideal</p>
+            <p>Bem drenado: Use terra arenosa ou própria para suculentas e cactos. Uma mistura simples é terra comum + areia grossa + um pouco de húmus.</p>
+               <p>Evite solos muito úmidos ou argilosos: Eles retêm água demais e favorecem o apodrecimento das raízes.</p>
+           <p>💧 3. Rega</p>
+                    <p>Rega moderada: Regue a babosa apenas quando o solo estiver completamente seco. Isso pode variar de uma vez por semana a cada 15 dias, dependendo do clima.</p>
+             <p>No inverno: Reduza ainda mais a frequência de rega, pois a planta entra em dormência e precisa de menos água.</p> 
+                 <p>✂️ 4. Poda e manutenção</p>
+            <p>Remova folhas velhas ou danificadas: Corte com uma faca limpa, perto da base.</p> 
+                <p>Use as folhas mais externas: Elas são mais maduras e contêm mais gel. Isso também ajuda a planta a crescer de forma equilibrada.</p> 
+            <p>🌿 5. Adubação</p> 
+            <p>Adube a cada 2 ou 3 meses: Use adubos orgânicos leves, como húmus de minhoca ou compostos naturais.</p>
+                <p>Evite adubos químicos fortes: A babosa não precisa de muitos nutrientes para se desenvolver bem.</p> 
+             <p>🐛 6. Pragas e doenças</p> 
+             <p>Babosas geralmente têm poucas pragas, mas podem aparecer cochonilhas ou fungos em ambientes úmidos demais.</p>
+                 <p>Faça controle natural: Use sabão de coco diluído ou uma solução com óleo de neem em casos leves.</p> <p>7. Replantio e propagação</p> <p>A babosa solta mudas (filhotes) na base: Quando essas mudas estiverem com cerca de 10 a 15 cm, você pode destacá-las e plantar em outro vaso.</p>
+           <p>Use vasos com furos: Isso evita o acúmulo de água e protege a raiz contra apodrecimento.</p> 
+                 <p>📅 8. Crescimento e colheita</p>
+            <p>Babosa cresce lentamente: Ela pode levar vários meses até estar pronta para colheita, especialmente em vasos pequenos.</p> 
+                <p>Para usar o gel: Corte uma folha externa, lave bem, retire a casca e utilize apenas o gel transparente interno.</p> 
+        <p>A babosa é ideal para quem busca uma planta bonita, resistente e útil. Com luz, solo drenado e pouca água, ela vai prosperar por muitos anos.</p>
+</section>
+        <footer>
+    <div class="container">
+      <p>&copy; 2025 PlantsWorld | Todos os direitos reservados</p>
+      <div class="social">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

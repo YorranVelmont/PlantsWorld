@@ -1,0 +1,584 @@
+/* plantas.css - Estilo para páginas individuais de plantas */
+:root {
+  --verde-primario: #2e7d32;
+  --verde-secundario: #4caf50;
+  --verde-claro: #81c784;
+  --verde-escuro: #1b5e20;
+  --verde-musgo: #4a5d23;
+  --bege: #f5f5dc;
+  --branco: #ffffff;
+  --cinza-claro: #f8f9fa;
+  --cinza-medio: #e9ecef;
+  --cinza-texto: #666;
+  --sombra: rgba(0, 0, 0, 0.1);
+  --sombra-hover: rgba(0, 0, 0, 0.15);
+}
+
+/* Reset específico para páginas de plantas */
+.planta-body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, var(--cinza-claro) 0%, var(--branco) 100%);
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Container principal */
+.planta-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+/* Header específico para páginas de plantas */
+.planta-header {
+  background: linear-gradient(135deg, var(--verde-escuro), var(--verde-primario));
+  color: var(--branco);
+  padding: 20px 0;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+.planta-header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.planta-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--branco);
+}
+
+.planta-logo i {
+  font-size: 2rem;
+}
+
+.planta-logo h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.planta-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.planta-nav a {
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.planta-nav a:hover,
+.planta-nav a.active {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.planta-nav a::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--branco);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.planta-nav a:hover::after,
+.planta-nav a.active::after {
+  width: 80%;
+}
+
+/* Hero da planta */
+.planta-hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+              var(--hero-image) center/cover no-repeat;
+  color: var(--branco);
+  text-align: center;
+  padding: 80px 20px;
+  margin-bottom: 40px;
+  border-radius: 0 0 20px 20px;
+}
+
+.planta-hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  font-weight: 700;
+}
+
+.planta-hero-content p {
+  font-size: 1.3rem;
+  max-width: 600px;
+  margin: 0 auto;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+/* CONTEÚDO PRINCIPAL ATUALIZADO */
+.planta-content {
+  background: var(--branco);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 40px var(--sombra);
+  margin-bottom: 50px;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Layout de informações da planta - ATUALIZADO */
+.planta-info {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 50px;
+  margin-bottom: 50px;
+  align-items: start;
+}
+
+/* CONTAINER DA IMAGEM QUADRADA */
+.planta-image-container {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  height: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  border: 8px solid var(--branco);
+  outline: 2px solid var(--verde-claro);
+  transition: all 0.4s ease;
+  background: var(--cinza-claro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.planta-image-container:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+  outline-color: var(--verde-primario);
+}
+
+.planta-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.planta-image-container:hover .planta-image {
+  transform: scale(1.05);
+}
+
+/* Badge decorativo na imagem */
+.planta-image-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, var(--verde-primario), var(--verde-secundario));
+  color: var(--branco);
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  z-index: 2;
+}
+
+/* Detalhes da planta */
+.planta-details {
+  padding: 10px 0;
+  flex: 1;
+}
+
+.planta-title {
+  color: var(--verde-escuro);
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.planta-subtitle {
+  color: var(--verde-primario);
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.planta-subtitle i {
+  font-size: 1.3rem;
+}
+
+.planta-meta {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--verde-primario);
+  font-weight: 500;
+  background: var(--cinza-claro);
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.meta-item:hover {
+  background: var(--verde-claro);
+  color: var(--verde-escuro);
+  transform: translateY(-2px);
+}
+
+.meta-item i {
+  font-size: 1.1rem;
+}
+
+.planta-description {
+  color: var(--cinza-texto);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: var(--cinza-claro);
+  border-radius: 12px;
+  border-left: 4px solid var(--verde-primario);
+}
+
+/* Seção de cuidados */
+.cuidados-section {
+  margin-top: 50px;
+}
+
+.cuidados-title {
+  color: var(--verde-escuro);
+  font-size: 2rem;
+  margin-bottom: 35px;
+  text-align: center;
+  position: relative;
+  font-weight: 600;
+}
+
+.cuidados-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--verde-primario), var(--verde-secundario));
+  margin: 15px auto;
+  border-radius: 2px;
+}
+
+.cuidados-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+}
+
+.cuidado-item {
+  background: var(--branco);
+  border-radius: 16px;
+  padding: 25px;
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 5px 20px var(--sombra);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.cuidado-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--verde-primario), var(--verde-secundario));
+}
+
+.cuidado-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px var(--sombra-hover);
+}
+
+.cuidado-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.cuidado-header i {
+  font-size: 1.5rem;
+  color: var(--verde-primario);
+  width: 40px;
+  height: 40px;
+  background: var(--cinza-claro);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.cuidado-item:hover .cuidado-header i {
+  background: var(--verde-primario);
+  color: var(--branco);
+  transform: scale(1.1);
+}
+
+.cuidado-header h4 {
+  color: var(--verde-escuro);
+  font-size: 1.3rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+.cuidado-text {
+  color: var(--cinza-texto);
+  line-height: 1.7;
+}
+
+.cuidado-text p {
+  margin-bottom: 12px;
+  padding-left: 10px;
+  border-left: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.cuidado-text p:hover {
+  border-left-color: var(--verde-claro);
+  padding-left: 15px;
+}
+
+.cuidado-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* Dicas extras */
+.dicas-extras {
+  background: linear-gradient(135deg, var(--verde-primario), var(--verde-escuro));
+  color: var(--branco);
+  padding: 35px;
+  border-radius: 20px;
+  margin-top: 50px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.dicas-extras::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 100%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+}
+
+.dicas-extras h4 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+}
+
+.dicas-extras p {
+  margin-bottom: 0;
+  font-size: 1.1rem;
+  opacity: 0.95;
+  position: relative;
+  z-index: 1;
+  line-height: 1.6;
+}
+
+/* Footer específico para páginas de plantas */
+.planta-footer {
+  background: var(--verde-escuro);
+  color: var(--branco);
+  padding: 40px 0 20px;
+  margin-top: 60px;
+}
+
+.planta-footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.planta-footer-column h3 {
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+  color: var(--verde-claro);
+}
+
+.planta-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.planta-footer-links li {
+  margin-bottom: 10px;
+}
+
+.planta-footer-links a {
+  color: var(--verde-claro);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.planta-footer-links a:hover {
+  color: var(--branco);
+  text-decoration: underline;
+}
+
+.planta-social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.planta-social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  color: var(--branco);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.planta-social-links a:hover {
+  background-color: var(--verde-secundario);
+  transform: translateY(-3px);
+}
+
+.planta-footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--verde-claro);
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVIDADE ATUALIZADA */
+@media (max-width: 1024px) {
+  .planta-info {
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+  }
+  
+  .planta-image-container {
+    max-width: 350px;
+    height: 350px;
+  }
+}
+
+@media (max-width: 868px) {
+  .planta-info {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+  
+  .planta-image-container {
+    max-width: 400px;
+    height: 400px;
+    margin: 0 auto;
+  }
+  
+  .planta-meta {
+    justify-content: center;
+  }
+  
+  .cuidados-lista {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .planta-header-content {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .planta-nav ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .planta-content {
+    padding: 25px;
+  }
+  
+  .planta-image-container {
+    max-width: 350px;
+    height: 350px;
+  }
+  
+  .planta-hero-content h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .planta-container {
+    width: 95%;
+  }
+  
+  .planta-content {
+    padding: 20px;
+  }
+  
+  .planta-image-container {
+    max-width: 300px;
+    height: 300px;
+  }
+  
+  .planta-title {
+    font-size: 2rem;
+  }
+  
+  .cuidado-item {
+    padding: 20px;
+  }
+  
+  .dicas-extras {
+    padding: 25px;
+  }
+}

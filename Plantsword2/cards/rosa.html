@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jardins</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <style>/* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #da2a2ada;
+      color: #000000;
+      line-height: 1.6;
+    }
+    
+    /* Container padrão */
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+      
+    
+    /* Cabeçalho */
+    header {
+      background-color: #d42008;
+      color: rgb(255, 255, 255);
+      padding: 20px 0;
+    }
+    
+    header h1 {
+      margin: 0;
+    }
+    
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    
+    nav a {
+      color: rgba(236, 236, 236, 0.712);
+      text-decoration: none;
+      font-weight: bold;
+    }
+    
+    nav a:hover {
+      text-decoration: underline;
+    }
+    
+    /* Hero */
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?luxury,garden') center/cover no-repeat;
+      color: rgba(128, 17, 17, 0.801);
+      text-align: center;
+      padding: 100px 20px;
+      background-attachment: fixed;
+    }
+    
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    
+    .hero p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+    
+    /* Dicas */
+    .dicas {
+      padding: 60px 0;
+      background-color: #d83f3977;
+    }
+    
+    .dicas h3 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2em;
+      color: #e4e6e4;
+    }
+    
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+    
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      max-width: 1000px;
+      transition: transform 0.3s ease;
+    }
+    
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .card img {
+      width: 100%;
+      display: block;
+    }
+    
+    .card h4 {
+      margin: 15px;
+      color: #4f6b50;
+    }
+    
+    .card p {
+      margin: 0 15px 20px;
+    }
+    
+    /* Galeria */
+    .galeria {
+      padding: 60px 0;
+    }
+    
+    .galeria h3 {
+      text-align: center;
+      color: #2E7D32;
+      margin-bottom: 40px;
+    }
+    
+    .fotos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    
+    .fotos img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 8px;
+    }
+    
+    /* Rodapé */
+    footer {
+      background-color: #3f5540;
+      color: white;
+      text-align: center;
+      padding: 30px 0;
+      margin-top: 40px;
+    }
+    
+    footer .social {
+      margin-top: 10px;
+    }
+    
+    footer .social a {
+      color: #92ba98;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    
+    footer .social a:hover {
+      text-decoration: underline;
+    }
+    </style>
+  <header>
+    <div class="container">
+      <h1>PlantsWorld</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Início</a></li>
+          <li><a href="#">Dicas</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Transforme seu jardim em uma obra de arte</h2>
+      <p>Dicas exclusivas para quem busca elegância e natureza no mesmo espaço.</p>
+    </div>
+  </section>
+
+  <section class="dicas">
+    <div class="container">
+      <h3>Dicas Recentes</h3>
+      <div class="cards">
+        <div class="card">
+          <img src="img.ro.webp" alt="Girassol">
+          <h4>Como cuidar de uma Rosa</h4>
+          <p>Cuidar de rosas exige um pouco mais de atenção que outras flores, mas com os cuidados certos, elas florescem lindas e saudáveis.</p> <p>Aqui vai um guia completo e direto para cuidar bem das suas rosas, seja em vaso ou no jardim:</p>
+<p>🌹 1. Luz solar</p>
+<p>Rosas precisam de muito sol: pelo menos 5 a 6 horas de sol direto por dia.</p> <p>Quanto mais sol, melhor será a floração.</p>
+
+<p>💧 2. Rega</p>
+<p>Regue regularmente, mas sem encharcar.
+No calor, regue 2 a 3 vezes por semana.
+No frio ou dias úmidos, reduza para 1 vez por semana.Regue na base da planta, evitando molhar as folhas (ajuda a prevenir fungos).</p>
+
+<p>🌱 3. Solo</p>
+<p>Prefira solo: 
+Bem drenado.
+Rico em matéria orgânica.
+pH levemente ácido (entre 6,0 e 6,5).
+Misture terra vegetal com composto orgânico ou húmus de minhoca.</p>
+ 
+<p>4. Rosas em vaso</p>
+<p>Use um vaso grande e fundo (mínimo 30–40 cm de profundidade).
+Drenagem é essencial: use brita ou argila expandida no fundo e certifique-se de que o vaso tenha furos.</p>
+
+<p>🌾 5. Adubação</p>
+<p>Adube a cada 15 a 30 dias na época de crescimento e floração (primavera e verão).
+    Use adubo específico para rosas ou um NPK tipo:
+    NPK 4-14-8 (mais fósforo → ajuda na floração).
+    Ou adubo orgânico: farinha de osso + esterco curtido.</p>
+
+<p>✂️ 6. Poda</p>
+<p>Poda de limpeza: remova folhas secas e flores murchas com frequência.
+    Poda anual (mais intensa): no fim do inverno/início da primavera.
+    Corte os galhos secos e os mais fracos, deixando os mais saudáveis e fortes.
+    Estimula nova brotação e flores mais bonitas.</p>
+
+<p>🐛 7. Pragas e doenças comuns</p>
+<p>Fique atento a:Pulgões, cochonilhas, ácaros: use óleo de neem ou sabão inseticida.
+    Fungos (manchas pretas, oídio, ferrugem): evite molhar as folhas, e use fungicidas naturais ou químicos, se necessário.
+    Boa ventilação ao redor da planta ajuda muito a evitar doenças.</p>
+
+<p>📍 Dicas extras</p>
+<p>As rosas gostam de constância, então evite mudar de lugar com frequência.
+    Sempre use luvas ao podar, pois os espinhos podem machucar.
+    Florescem melhor em clima ameno com boa luminosidade.</p>
+    </div>
+  </section>
+  
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 PlantsWorld | Todos os direitos reservados</p>
+      <div class="social">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

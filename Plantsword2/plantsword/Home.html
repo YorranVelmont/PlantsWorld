@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlantsWorld - Transforme seu jardim</title>
+  <link rel="stylesheet" href="CSS/Home.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Loading Inicial -->
+  <div class="page-loading">
+    <div class="loading-spinner"></div>
+  </div>
+
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <i class="fas fa-leaf"></i>
+          <h1>PlantsWorld</h1>
+        </div>
+        <div class="mobile-menu">
+          <i class="fas fa-bars"></i>
+        </div>
+        <nav class="nav-menu">
+          <ul>
+            <li><a href="/plantsword/Home.html" class="active">Início</a></li>
+            <li><a href="/cards/girassol.html">Girassol</a></li>
+            <li><a href="/cards/rosa.html">Rosa</a></li>
+            <li><a href="/cards/marga.html">Margarida</a></li>
+            <li><a href="/cards/babosa.html">Babosa</a></li>
+            <li><a href="/plantsword/formulario.html">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slider Hero -->
+<section class="hero-slider">
+  <div class="slides-container">
+    <!-- Slide 1 -->
+    <div class="slide active" style="background-image: url('/plantsword/fotos/img.9.webp')">
+      <div class="slide-content">
+        <div class="container">
+          <h2>Transforme seu jardim em uma obra de arte</h2>
+          <p>Dicas exclusivas para quem busca elegância e natureza no mesmo espaço.</p>
+          <a href="#dicas" class="cta-button">Ver Dicas</a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Slide 2 -->
+    <div class="slide" style="background-image: url('/plantsword/fotos/img.1.webp')">
+      <div class="slide-content">
+        <div class="container">
+          <h2>Cuide das suas plantas com amor</h2>
+          <p>Aprenda as melhores técnicas para manter suas plantas sempre saudáveis e vibrantes.</p>
+          <a href="#dicas" class="cta-button">Aprender Mais</a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Slide 3 -->
+    <div class="slide" style="background-image: url('/plantsword/fotos/img.12.webp')">
+      <div class="slide-content">
+        <div class="container">
+          <h2>Jardins que inspiram</h2>
+          <p>Descubra como criar espaços verdes que trazem paz e beleza para seu dia a dia.</p>
+          <a href="#dicas" class="cta-button">Inspirar-se</a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Slide 4 -->
+    <div class="slide" style="background-image: url('/plantsword/fotos/img.10.webp')">
+      <div class="slide-content">
+        <div class="container">
+          <h2>Plantas medicinais em casa</h2>
+          <p>Conheça as plantas que curam e aprenda a cultivá-las no seu jardim.</p>
+          <a href="#dicas" class="cta-button">Descobrir</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Controles do Slider -->
+  <div class="slider-controls">
+    <div class="slider-arrows">
+      <button class="slider-arrow slider-prev" aria-label="Slide anterior">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="slider-arrow slider-next" aria-label="Próximo slide">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+    
+    <div class="slider-dots">
+      <button class="slider-dot active" aria-label="Ir para slide 1"></button>
+      <button class="slider-dot" aria-label="Ir para slide 2"></button>
+      <button class="slider-dot" aria-label="Ir para slide 3"></button>
+      <button class="slider-dot" aria-label="Ir para slide 4"></button>
+    </div>
+  </div>
+</section>
+
+  <section class="recursos">
+    <div class="container">
+      <h2 class="animated-element">Por que escolher a PlantsWorld?</h2>
+      <div class="recursos-grid">
+        <div class="recurso-card animated-element">
+          <div class="recurso-icon">
+            <i class="fas fa-seedling"></i>
+          </div>
+          <h3>Dicas Especializadas</h3>
+          <p>Guias completos para cuidar de cada tipo de planta, desde as mais comuns até as mais exóticas.</p>
+        </div>
+        <div class="recurso-card animated-element delay-1">
+          <div class="recurso-icon">
+            <i class="fas fa-calendar-alt"></i>
+          </div>
+          <h3>Calendário de Plantio</h3>
+          <p>Saiba a melhor época para plantar e cuidar de suas flores e plantas durante o ano todo.</p>
+        </div>
+        <div class="recurso-card animated-element delay-2">
+          <div class="recurso-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Comunidade Ativa</h3>
+          <p>Compartilhe experiências e aprenda com outros amantes de jardinagem em nossa comunidade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dicas" id="dicas">
+    <div class="container">
+      <h2 class="animated-element">Dicas de Plantas</h2>
+      
+      <div class="filtro-dicas animated-element delay-1">
+        <button class="filtro-btn active" data-filter="all">Todas</button>
+        <button class="filtro-btn" data-filter="flores">Flores</button>
+        <button class="filtro-btn" data-filter="suculentas">Suculentas</button>
+        <button class="filtro-btn" data-filter="medicinais">Medicinais</button>
+      </div>
+      
+      <div class="cards">
+        <div class="card animated-element" data-category="flores">
+          <img src="/plantsword/fotos/img.a.webp" alt="Girassol">
+          <div class="card-content">
+            <h4>Como cuidar de Girassol</h4>
+            <p>Guia completo para cultivar girassóis vibrantes e saudáveis em seu jardim.</p>
+            <a href="/cards/girassol.html" class="card-link">Ver dicas <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        
+        <div class="card animated-element delay-1" data-category="flores">
+          <img src="/plantsword/fotos/img.b.webp" alt="Rosa">
+          <div class="card-content">
+            <h4>Como cuidar de Rosas</h4>
+            <p>Aprenda os segredos para ter rosas lindas e perfumadas o ano todo.</p>
+            <a href="/cards/rosa.html" class="card-link">Ver dicas <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        
+        <div class="card animated-element delay-2" data-category="flores">
+          <img src="/plantsword/fotos/img.c.webp" alt="Margaridas">
+          <div class="card-content">
+            <h4>Como cuidar de Margaridas</h4>
+            <p>Dicas para manter suas margaridas sempre floridas e saudáveis.</p>
+            <a href="/cards/marga.html" class="card-link">Ver dicas <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        
+        <div class="card animated-element delay-3" data-category="medicinais">
+          <img src="/plantsword/fotos/img.f.webp" alt="Babosa">
+          <div class="card-content">
+            <h4>Como cuidar de Babosa</h4>
+            <p>Descubra como cultivar e usar a babosa, uma planta com múltiplos benefícios.</p>
+            <a href="/cards/babosa.html" class="card-link">Ver dicas <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="galeria">
+    <div class="container">
+      <h2 class="animated-element">Inspiração para seu Jardim</h2>
+      <div class="fotos">
+        <div class="foto-item animated-element">
+          <img src="/plantsword/fotos/jarflor.jfif" alt="Jardim florido">
+          <div class="foto-overlay">
+            <p>Jardim Colorido</p>
+          </div>
+        </div>
+        <div class="foto-item animated-element delay-1">
+          <img src="/plantsword/fotos/jarsuc.jfif" alt="Suculentas">
+          <div class="foto-overlay">
+            <p>Jardim de Suculentas</p>
+          </div>
+        </div>
+        <div class="foto-item animated-element delay-2">
+          <img src="/plantsword/fotos/ervasarom.jfif" alt="Ervas aromáticas">
+          <div class="foto-overlay">
+            <p>Horta de Ervas</p>
+          </div>
+        </div>
+        <div class="foto-item animated-element delay-3">
+          <img src="/plantsword/fotos/jarvert.jfif" alt="Jardim vertical">
+          <div class="foto-overlay">
+            <p>Jardim Vertical</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="container">
+      <h2 class="animated-element">Receba Dicas Exclusivas</h2>
+      <p class="animated-element delay-1">Inscreva-se em nossa newsletter e receba semanalmente dicas de jardinagem, novidades e ofertas especiais.</p>
+      <form class="newsletter-form animated-element delay-2">
+        <input type="email" class="newsletter-input" placeholder="Seu melhor e-mail" required>
+        <button type="submit" class="newsletter-btn">Inscrever</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column animated-element">
+          <h3>PlantsWorld</h3>
+          <p>Transformando jardins e vidas através do conhecimento sobre plantas e jardinagem.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-column animated-element delay-1">
+          <h3>Links Rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="Home.html">Início</a></li>
+          </ul>
+        </div>
+        <div class="footer-column animated-element delay-2">
+          <h3>Contato</h3>
+          <ul class="footer-links">
+            <li><a href="formulario.html">Fale Conosco</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Termos de Uso</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom animated-element delay-3">
+        <p>&copy; 2025 PlantsWorld | Todos os direitos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>
